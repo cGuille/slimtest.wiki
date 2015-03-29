@@ -1,4 +1,4 @@
-Here is how I created the database:
+Here is how I created the MySQL database:
 ```sql
 CREATE DATABASE `slimtest` CHARACTER SET utf8 COLLATE utf8_general_ci;
 GRANT ALL ON `slimtest`.* TO `slimtest`@localhost IDENTIFIED BY 'slimtest';
